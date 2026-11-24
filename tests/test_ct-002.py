@@ -23,7 +23,7 @@ def capturar_tela(navegador, resultado):
     # Monta o caminho completo da imagem
     caminho_imagem = os.path.join(
         pasta_evidencias,
-        f"add_amigo_{resultado}_{data_hora}.png"
+        f"ct002_seguir_{resultado}_{data_hora}.png"
     )
 
     # Captura a tela
@@ -34,7 +34,7 @@ def capturar_tela(navegador, resultado):
     else:
         print("\nNão foi possível salvar a evidência.")
 
-def test_add_amigo():
+def test_seguir_usuario():
     navegador = webdriver.Chrome()
 
     try:

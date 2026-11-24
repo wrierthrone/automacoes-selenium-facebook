@@ -26,7 +26,7 @@ def capturar_tela(navegador, resultado):
     # Monta o caminho completo da imagem
     caminho_imagem = os.path.join(
         pasta_evidencias,
-        f"reels_{resultado}_{data_hora}.png"
+        f"ct003_reels_{resultado}_{data_hora}.png"
     )
 
     # Captura a tela
