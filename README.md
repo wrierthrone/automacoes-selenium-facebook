@@ -1,0 +1,1 @@
+O ambiente virtual que está no .gitignore está nomeado como "trabalho-a3/" ou ".venv/". Não criar com outro nome no caso de fazer novos commits.

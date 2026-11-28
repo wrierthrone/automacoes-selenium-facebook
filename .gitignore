@@ -1,4 +1,5 @@
 trabalho-a3/
+.vev/
 __pycache__/
 *.pyc
 .pytest_cache/
