@@ -1,6 +1,7 @@
 trabalho-a3/
 .vev/
 __pycache__/
+tests/__pycache__/
 *.pyc
 .pytest_cache/
 .env
